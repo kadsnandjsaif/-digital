@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Качественный ремонт телефонов, ноутбуков, компьютеров и телевизоров в Саратове. Работаем более 5 лет. Гарантия до 2 лет. Бесплатная диагностика за 15 минут. Выезд инженера за 60 минут.">
+  <meta name="keywords" content="ремонт телефонов Саратов, ремонт ноутбуков Саратов, ремонт компьютеров Саратов, ремонт телевизоров Саратов, замена экрана Саратов, ремонт цифровой техники">
+  <meta name="author" content="СаратовТехСервис">
+  <meta property="og:title" content="Ремонт телефонов, ноутбуков и телевизоров в Саратове | СаратовТехСервис">
+  <meta property="og:description" content="Срочный ремонт цифровой техники в Саратове. Выезд инженера за 60 минут. Сохраним все ваши данные. Гарантия до 2 лет.">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="website">
+  <title>Ремонт телефонов, ноутбуков и телевизоров в Саратове | СаратовТехСервис</title>
+  <link rel="canonical" href="https://kadsnandjsaif.github.io/SarTehDigital/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-accent-line"></div>
+    <div class="container header-inner">
+      <a href="./" class="logo-link" aria-label="СаратовТехСервис">
+        <img src="logo.svg" alt="СаратовТехСервис" width="64" height="64" class="logo-img">
+      </a>
+      <div class="header-right">
+        <span class="header-hours">Ежедневно 08:00–21:00</span>
+        <a href="tel:+79093349511" class="header-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+7 (909) 334-95-11</span>
+        </a>
+        <a href="#lead-form" class="btn-primary">Оставить заявку</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-inner">
+        <div class="hero-block">
+          <div class="hero-content">
+            <h1 class="hero-title">Качественный ремонт цифровой техники в Саратове с гарантией до 2 лет</h1>
+            <div class="hero-cards">
+              <div class="hero-card" data-card="0">
+                <h2 class="hero-card-title">Гарантия до 2 лет</h2>
+                <p class="hero-card-desc">Даём гарантию даже на сложный ремонт</p>
+              </div>
+              <div class="hero-card" data-card="1">
+                <h2 class="hero-card-title">Выезд инженера за 60 минут</h2>
+                <p class="hero-card-desc">Работаем по всему Саратову и Энгельсу</p>
+              </div>
+              <div class="hero-card" data-card="2">
+                <h2 class="hero-card-title">Сохраним все ваши данные</h2>
+                <p class="hero-card-desc">Фото, документы, пароли — в безопасности</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-slider-wrap">
+            <div class="hero-slider" id="hero-slider">
+              <div class="hero-slider-track" id="hero-slider-track">
+                <img src="img/imgSlider.jfif" alt="Ремонт цифровой техники">
+                <img src="img/imgSlider.jfif" alt="Ремонт ноутбуков">
+                <img src="img/imgSlider.jfif" alt="Ремонт телефонов">
+                <img src="img/imgSlider.jfif" alt="Ремонт телевизоров">
+                <img src="img/imgSlider.jfif" alt="Ремонт компьютеров">
+                <img src="img/imgSlider.jfif" alt="Ремонт планшетов">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-form-wrap">
+          <div class="lead-form max-w-form" id="lead-form">
+            <h3 class="form-title">Оставьте заявку на ремонт</h3>
+            <p class="form-desc">Инженер свяжется с вами в течение 30 минут</p>
+            <form class="lead-form-inner" data-form="hero">
+              <div class="form-row">
+                <label class="sr-only" for="name-hero">Ваше имя</label>
+                <div class="input-wrap">
+                  <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <input type="text" id="name-hero" name="name" placeholder="Ваше имя" required>
+                </div>
+                <label class="sr-only" for="phone-hero">Номер телефона</label>
+                <div class="input-wrap">
+                  <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <input type="tel" id="phone-hero" name="phone" placeholder="+7 (___) ___-__-__" required inputmode="tel" title="Введите номер в формате +7 (909) 334-95-11">
+                </div>
+              </div>
+              <label class="consent-label"><input type="checkbox" name="consent" required><span>Я соглашаюсь с <a href="privacy.html" target="_blank">политикой конфиденциальности</a></span></label>
+              <button type="submit" class="btn-submit">Отправить заявку</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slider-section">
+      <div class="container">
+        <h2 class="section-title">Мы отремонтируем вашу:</h2>
+        <div class="appliance-icons" id="appliance-icons">
+          <button type="button" class="appliance-btn active" data-index="0" aria-label="Телефоны - Ремонт телефонов в Саратове" aria-pressed="true">
+            <span class="icon-wrap"><img src="iconSlider/fridge.png" alt="Ремонт телефонов в Саратове" width="40" height="40" loading="lazy"></span>
+            <span>Телефоны</span>
+          </button>
+          <button type="button" class="appliance-btn" data-index="1" aria-label="Ноутбуки - Ремонт ноутбуков в Саратове" aria-pressed="false">
+            <span class="icon-wrap"><img src="iconSlider/washing_machine.png" alt="Ремонт ноутбуков в Саратове" width="40" height="40" loading="lazy"></span>
+            <span>Ноутбуки</span>
+          </button>
+          <button type="button" class="appliance-btn" data-index="2" aria-label="Компьютеры - Ремонт компьютеров в Саратове" aria-pressed="false">
+            <span class="icon-wrap"><img src="iconSlider/boiler.png" alt="Ремонт компьютеров в Саратове" width="40" height="40" loading="lazy"></span>
+            <span>Компьютеры</span>
+          </button>
+          <button type="button" class="appliance-btn" data-index="3" aria-label="Телевизоры - Ремонт телевизоров в Саратове" aria-pressed="false">
+            <span class="icon-wrap"><img src="iconSlider/washer.png" alt="Ремонт телевизоров в Саратове" width="40" height="40" loading="lazy"></span>
+            <span>Телевизоры</span>
+          </button>
+          <button type="button" class="appliance-btn" data-index="4" aria-label="Планшеты - Ремонт планшетов в Саратове" aria-pressed="false">
+            <span class="icon-wrap"><img src="iconSlider/microwave.png" alt="Ремонт планшетов в Саратове" width="40" height="40" loading="lazy"></span>
+            <span>Планшеты</span>
+          </button>
+        </div>
+        <div class="slider-row">
+          <div class="slider-main">
+            <div class="slider-viewport" id="slider-viewport">
+              <div class="slider-track" id="slider-track">
+                <div class="slider-slide active">
+                  <article class="slider-card" itemscope itemtype="https://schema.org/Service">
+                    <div class="slider-card-header"><div class="slider-card-body">
+                      <div class="slider-card-icon"><img src="iconSlider/fridge.png" alt="Ремонт телефонов в Саратове" width="56" height="56" loading="lazy"></div>
+                      <ul class="slider-card-services">
+                        <li><span class="dot">&#8226;</span><span>комплексная диагностика всех узлов за 15 минут</span></li>
+                        <li><span class="dot">&#8226;</span><span>замена дисплея с сохранением влагозащиты и всех функций</span></li>
+                        <li><span class="dot">&#8226;</span><span>ремонт разъёмов зарядки и микропайка материнской платы</span></li>
+                      </ul>
+                    </div></div>
+                    <div class="slider-card-footer">
+                      <p class="guarantee">гарантия на работу до 2 лет</p>
+                      <p>выезд инженера в любой район Саратова и Энгельса</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="slider-slide">
+                  <article class="slider-card" itemscope itemtype="https://schema.org/Service">
+                    <div class="slider-card-header"><div class="slider-card-body">
+                      <div class="slider-card-icon"><img src="iconSlider/washing_machine.png" alt="Ремонт ноутбуков в Саратове" width="56" height="56" loading="lazy"></div>
+                      <ul class="slider-card-services">
+                        <li><span class="dot">&#8226;</span><span>комплексная диагностика материнской платы, видеокарты и памяти</span></li>
+                        <li><span class="dot">&#8226;</span><span>чистка от пыли с заменой термопасты и термопрокладок</span></li>
+                        <li><span class="dot">&#8226;</span><span>апгрейд и модернизация: установка SSD, добавление RAM</span></li>
+                      </ul>
+                    </div></div>
+                    <div class="slider-card-footer">
+                      <p class="guarantee">гарантия 2 года даже на сложный ремонт</p>
+                      <p>вернём к жизни за 1-2 дня</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="slider-slide">
+                  <article class="slider-card" itemscope itemtype="https://schema.org/Service">
+                    <div class="slider-card-header"><div class="slider-card-body">
+                      <div class="slider-card-icon"><img src="iconSlider/boiler.png" alt="Ремонт компьютеров в Саратове" width="56" height="56" loading="lazy"></div>
+                      <ul class="slider-card-services">
+                        <li><span class="dot">&#8226;</span><span>выездная диагностика на дому — найдём причину сбоя за 30 минут</span></li>
+                        <li><span class="dot">&#8226;</span><span>подбор и установка комплектующих с гарантией совместимости</span></li>
+                        <li><span class="dot">&#8226;</span><span>чистка системного блока от пыли с полной профилактикой</span></li>
+                      </ul>
+                    </div></div>
+                    <div class="slider-card-footer">
+                      <p class="guarantee">гарантия 2 года на установленные компоненты</p>
+                      <p>сборка игрового ПК и апгрейд под ваши задачи</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="slider-slide">
+                  <article class="slider-card" itemscope itemtype="https://schema.org/Service">
+                    <div class="slider-card-header"><div class="slider-card-body">
+                      <div class="slider-card-icon"><img src="iconSlider/washer.png" alt="Ремонт телевизоров в Саратове" width="56" height="56" loading="lazy"></div>
+                      <ul class="slider-card-services">
+                        <li><span class="dot">&#8226;</span><span>замена подсветки LED и OLED с ювелирной точностью</span></li>
+                        <li><span class="dot">&#8226;</span><span>ремонт плат питания и T-Con с использованием паяльного оборудования</span></li>
+                        <li><span class="dot">&#8226;</span><span>настройка Smart TV, подключение к интернету и медиа-сервисам</span></li>
+                      </ul>
+                    </div></div>
+                    <div class="slider-card-footer">
+                      <p class="guarantee">гарантия 2 года — самая длительная в Саратове</p>
+                      <p>оригинальные модули Samsung и LG в наличии</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="slider-slide">
+                  <article class="slider-card" itemscope itemtype="https://schema.org/Service">
+                    <div class="slider-card-header"><div class="slider-card-body">
+                      <div class="slider-card-icon"><img src="iconSlider/microwave.png" alt="Ремонт планшетов в Саратове" width="56" height="56" loading="lazy"></div>
+                      <ul class="slider-card-services">
+                        <li><span class="dot">&#8226;</span><span>микропайка при повреждении материнской платы</span></li>
+                        <li><span class="dot">&#8226;</span><span>замена стекла и тачскрина с сохранением оригинального дисплея</span></li>
+                        <li><span class="dot">&#8226;</span><span>восстановление после падения — крепление корпуса, замена элементов</span></li>
+                      </ul>
+                    </div></div>
+                    <div class="slider-card-footer">
+                      <p class="guarantee">гарантия 1.5 года на все виды ремонта</p>
+                      <p>исправим то, от чего отказались другие сервисы</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slider-banner-wrap">
+            <div class="slider-banner" id="slider-banner">
+              <div class="slider-banner-track" id="slider-banner-track">
+                <img src="img/imgSlider.jfif" alt="Инженер ремонтирует технику">
+                <img src="img/imgSlider.jfif" alt="Ремонт ноутбука">
+                <img src="img/imgSlider.jfif" alt="Замена экрана телефона">
+                <img src="img/imgSlider.jfif" alt="Диагностика компьютера">
+                <img src="img/imgSlider.jfif" alt="Ремонт телевизора">
+                <img src="img/imgSlider.jfif" alt="Обслуживание цифровой техники">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-form-wrap">
+          <div class="lead-form max-w-form" id="lead-form-slider">
+            <h3 class="form-title">Оставьте заявку на ремонт</h3>
+            <p class="form-desc">Инженер свяжется с вами в течение 30 минут</p>
+            <form class="lead-form-inner" data-form="slider">
+              <div class="form-row">
+                <label class="sr-only" for="name-slider">Ваше имя</label>
+                <div class="input-wrap">
+                  <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <input type="text" id="name-slider" name="name" placeholder="Ваше имя" required>
+                </div>
+                <label class="sr-only" for="phone-slider">Номер телефона</label>
+                <div class="input-wrap">
+                  <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <input type="tel" id="phone-slider" name="phone" placeholder="+7 (___) ___-__-__" required inputmode="tel" title="Введите номер в формате +7 (909) 334-95-11">
+                </div>
+              </div>
+              <label class="consent-label"><input type="checkbox" name="consent" required><span>Я соглашаюсь с <a href="privacy.html" target="_blank">политикой конфиденциальности</a></span></label>
+              <button type="submit" class="btn-submit">Отправить заявку</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-section">
+      <div class="section-bg"></div>
+      <div class="container">
+        <h2 class="section-title">Почему мы</h2>
+        <div class="why-grid" id="why-grid">
+          <div class="why-card" data-id="1" style="transition-delay: 0ms">
+            <h3>На рынке более 5 лет</h3>
+            <p>Работаем с оригинальными запчастями. Качественный ремонт микроэлектроники и замена дисплеев. Apple, Samsung, Xiaomi, Huawei, LG, ASUS. Выезжаем во все районы Саратова и Энгельса. С гарантией на запчасти от 2 лет.</p>
+          </div>
+          <div class="why-card" data-id="2" style="transition-delay: 100ms">
+            <h3>Лучшие спецы по цифровой технике</h3>
+            <p>Работаем с паяльным и диагностическим оборудованием. Сложный ремонт материнских плат и восстановление данных. Sony, Dell, Lenovo, Acer, BQ. Работаем в Ленинском, Заводском, Октябрьском районе. С гарантией от 1.5 лет.</p>
+          </div>
+          <div class="why-card" data-id="3" style="transition-delay: 200ms">
+            <h3>Срочный выезд и диагностика</h3>
+            <p>Выезд инженера в течение часа. Бесплатная диагностика при вас за 15 минут. Honor, Realme, Nokia, Philips. Приедем в любой район Саратова без выходных. С фиксированной ценой после осмотра.</p>
+          </div>
+          <div class="why-card" data-id="4" style="transition-delay: 300ms">
+            <h3>Честные цены и сохранение данных</h3>
+            <p>Цена не меняется после диагностики. Приоритет — сохранение ваших фото, документов, паролей. MSI, Gigabyte, Intel, AMD, HP. Работаем с физическими и юридическими лицами. С гарантией конфиденциальности.</p>
+          </div>
+          <div class="why-card" data-id="5" style="transition-delay: 400ms">
+            <h3>Свой склад оригинальных запчастей</h3>
+            <p>Не теряем время на поиск деталей. Дисплеи, аккумуляторы, разъёмы, микросхемы — в наличии. Canon, Epson, Norton, Defender. Обслуживаем Саратов и область. С гарантией на быструю поставку редких комплектующих.</p>
+          </div>
+          <div class="why-card" data-id="6" style="transition-delay: 500ms">
+            <h3>Комплексное обслуживание и апгрейд</h3>
+            <p>Чистка, замена термопасты, оптимизация ОС. Поможем выбрать и установить новые компоненты. Transcend, Kingston, Seagate, Western Digital. Консультация по модернизации вашей техники. С гарантией совместимости и производительности.</p>
+          </div>
+        </div>
+        <div class="why-form-wrap">
+          <div class="lead-form max-w-form" id="lead-form-why">
+            <h3 class="form-title">Оставьте заявку на ремонт</h3>
+            <p class="form-desc">Наши инженеры свяжутся с вами в течение 30 минут</p>
+            <form class="lead-form-inner" data-form="why">
+              <div class="form-row">
+                <label class="sr-only" for="name-why">Ваше имя</label>
+                <div class="input-wrap">
+                  <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <input type="text" id="name-why" name="name" placeholder="Ваше имя" required>
+                </div>
+                <label class="sr-only" for="phone-why">Номер телефона</label>
+                <div class="input-wrap">
+                  <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <input type="tel" id="phone-why" name="phone" placeholder="+7 (___) ___-__-__" required inputmode="tel" title="Введите номер в формате +7 (909) 334-95-11">
+                </div>
+              </div>
+              <label class="consent-label"><input type="checkbox" name="consent" required><span>Я соглашаюсь с <a href="privacy.html" target="_blank">политикой конфиденциальности</a></span></label>
+              <button type="submit" class="btn-submit">Отправить заявку</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section">
+      <div class="container">
+        <h2 class="section-title">Видео-отзывы наших клиентов</h2>
+        <div class="reviews-grid">
+          <button class="review-card" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1" type="button">
+            <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Видео-отзыв клиента 1" loading="lazy">
+            <span class="review-play" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="rgba(0,0,0,0.5)"/><path d="M19 15l14 9-14 9V15z" fill="#fff"/></svg>
+            </span>
+          </button>
+          <button class="review-card" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1" type="button">
+            <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Видео-отзыв клиента 2" loading="lazy">
+            <span class="review-play" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="rgba(0,0,0,0.5)"/><path d="M19 15l14 9-14 9V15z" fill="#fff"/></svg>
+            </span>
+          </button>
+          <button class="review-card" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1" type="button">
+            <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Видео-отзыв клиента 3" loading="lazy">
+            <span class="review-play" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="rgba(0,0,0,0.5)"/><path d="M19 15l14 9-14 9V15z" fill="#fff"/></svg>
+            </span>
+          </button>
+          <button class="review-card" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1" type="button">
+            <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Видео-отзыв клиента 4" loading="lazy">
+            <span class="review-play" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="rgba(0,0,0,0.5)"/><path d="M19 15l14 9-14 9V15z" fill="#fff"/></svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="video-modal-overlay" id="video-modal" aria-hidden="true">
+      <div class="video-modal">
+        <button type="button" class="video-modal-close" id="video-modal-close" aria-label="Закрыть">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="video-modal-body" id="video-modal-body"></div>
+      </div>
+    </div>
+
+    <section class="faq-section">
+      <div class="section-bg faq-bg"></div>
+      <div class="container">
+        <h2 class="section-title">Вопросы и ответы</h2>
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item open" data-id="1" style="transition-delay: 0ms">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-answer-1">
+              <span class="faq-question">Вы гарантируете, что не удалите мои фото и документы во время ремонта?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-content" id="faq-answer-1">
+              <div class="faq-answer">
+                <p>Гарантируем. Сохранение данных — наш приоритет.</p>
+                <p>Перед любым ремонтом, если это возможно, мы создаём резервную копию.</p>
+                <p>Однако, если устройство не включается, риск потери данных возрастает с каждым днём задержки ремонта.</p>
+                <p>Поэтому важна оперативная профессиональная диагностика — она в разы увеличивает шансы на спасение информации.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" data-id="2" style="transition-delay: 100ms">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-2">
+              <span class="faq-question">Почему замена экрана на iPhone у вас стоит дороже, чем в палатке в торговом центре?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-content" id="faq-answer-2">
+              <div class="faq-answer">
+                <p>В палатке часто ставят дешёвые копии, которые теряют цветопередачу, отпечаток пальца и влагозащиту.</p>
+                <p>Мы используем оригинальные или сертифицированные дисплеи с сохранением всех функций.</p>
+                <p>Но главное — некачественный экран может перегрузить контроллер на материнской плате. Его ремонт будет стоить дороже самого телефона.</p>
+                <p>Мы даём гарантию 2 года, что такого не случится.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" data-id="3" style="transition-delay: 200ms">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-3">
+              <span class="faq-question">Ноутбук стал сильно греться и выключаться. Можно просто почистить от пыли?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-content" id="faq-answer-3">
+              <div class="faq-answer">
+                <p>Чистка — это только часть решения.</p>
+                <p>Перегрев — симптом серьёзных проблем: высохла термопаста, забился радиатор, или начал выходить из строя чип на видеокарте/процессоре.</p>
+                <p>Наш мастер проведёт полную диагностику системы охлаждения и нагрузки.</p>
+                <p>Часто своевременная чистка с заменой термопасты и профилактикой предотвращает дорогостоящий ремонт или замену видеокарты.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" data-id="4" style="transition-delay: 300ms">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-4">
+              <span class="faq-question">Зачем мне апгрейд компьютера, если можно купить новый?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-content" id="faq-answer-4">
+              <div class="faq-answer">
+                <p>Апгрейд в 3-4 раза дешевле новой покупки.</p>
+                <p>За разумные деньги вы получаете производительность современного ПК: установим быстрый SSD, добавим оперативной памяти, заменим видеокарту.</p>
+                <p>Мы подберём оптимальные компоненты под ваши задачи — игры, работа, учёба.</p>
+                <p>Вы платите только за мощь, а не за новый корпус, блок питания и лицензию Windows, которые у вас уже есть.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" data-id="5" style="transition-delay: 400ms">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-5">
+              <span class="faq-question">Телевизор показывает полосы. Стоит ли его ремонтировать или проще купить новый?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-content" id="faq-answer-5">
+              <div class="faq-answer">
+                <p>В 80% случаев ремонт выгоднее новой покупки.</p>
+                <p>Полосы часто означают проблему с шлейфом или платой управления (T-Con) — ремонт стоит 20-30% от цены нового телевизора.</p>
+                <p>Наш мастер точно определит, что сломалось. Если требуется замена дорогой матрицы — мы честно скажем, что ремонт нецелесообразен.</p>
+                <p>Но сначала — бесплатная диагностика, которая сэкономит вам десятки тысяч рублей.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="./" class="footer-logo-link" aria-label="СаратовТехСервис">
+            <img src="logof.svg" alt="СаратовТехСервис" width="96" height="96" class="footer-logo-img">
+          </a>
+          <p class="footer-brand-desc">Профессиональный ремонт цифровой техники в Саратове и Энгельсе. Работаем для вас более 5 лет.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link" aria-label="ВКонтакте">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M21.58 6.62c.15-.5 0-.87-.72-.87h-2.37c-.6 0-.88.32-1.03.67 0 0-1.2 2.93-2.91 4.84-.55.55-.8.73-1.1.73-.15 0-.37-.18-.37-.68V6.62c0-.6-.17-.87-.68-.87H9.14c-.38 0-.6.28-.6.54 0 .57.85.7.94 2.3v3.48c0 .76-.14.9-.44.9-.8 0-2.76-2.96-3.92-6.35C4.9 6.01 4.67 5.75 4.07 5.75H1.69c-.68 0-.81.32-.81.67 0 .63.8 3.74 3.71 7.85C6.52 17.39 9.1 18.75 11.4 18.75c1.4 0 1.57-.31 1.57-.86v-2.13c0-.68.14-.81.62-.81.35 0 .95.18 2.35 1.52 1.6 1.6 1.87 2.32 2.77 2.32h2.37c.68 0 1.01-.34.82-.99-.21-.66-.97-1.61-1.98-2.74-.55-.65-1.37-1.35-1.62-1.7-.35-.45-.25-.65 0-1.05 0 0 2.87-4.05 3.17-5.42z"/></svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Telegram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.03-1.97 1.25-5.55 3.67-.53.36-1 .54-1.42.53-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.41-1.41-.87.03-.24.37-.49 1.02-.75 3.99-1.74 6.65-2.89 7.99-3.44 3.8-1.58 4.59-1.86 5.1-1.87.11 0 .37.03.54.17.14.12.18.28.2.45-.01.06.01.24 0 .37z"/></svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.29-.15-1.73-.85-2-.95-.27-.1-.47-.15-.67.15-.2.29-.77.95-.95 1.14-.17.2-.35.22-.64.07-.29-.14-1.24-.46-2.37-1.46-.87-.78-1.47-1.74-1.64-2.04-.17-.29-.02-.45.13-.59.14-.13.29-.35.44-.52.15-.17.2-.29.3-.49.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.07.14.2 2.1 3.22 5.1 4.51.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.73-.71 1.98-1.39.24-.68.24-1.27.17-1.39-.07-.12-.27-.2-.57-.34zm-5.48 7.47h-.02a9.9 9.9 0 0 1-5.22-1.43l-.37-.22-3.9 1.02 1.04-3.8-.24-.39A9.87 9.87 0 0 1 2.06 12c0-5.52 4.48-10 10-10 2.67 0 5.18 1.04 7.07 2.93A9.94 9.94 0 0 1 22.06 12c0 5.52-4.48 10-10 10z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Услуги</h4>
+          <ul class="footer-list">
+            <li><a href="#">Ремонт телефонов</a></li>
+            <li><a href="#">Ремонт ноутбуков</a></li>
+            <li><a href="#">Ремонт компьютеров</a></li>
+            <li><a href="#">Ремонт телевизоров</a></li>
+            <li><a href="#">Ремонт планшетов</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Контакты</h4>
+          <ul class="footer-contacts">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+79093349511">+7 (909) 334-95-11</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Саратов и Энгельс</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Ежедневно 08:00–21:00</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Документы</h4>
+          <ul class="footer-list">
+            <li><a href="privacy.html">Политика конфиденциальности</a></li>
+            <li><a href="terms.html">Пользовательское соглашение</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 СаратовТехСервис — все права защищены</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="modal-overlay" aria-hidden="true">
+    <div class="modal">
+      <h4 class="modal-title">Спасибо за заявку!</h4>
+      <p class="modal-text">Инженер свяжется с вами в ближайшее время.</p>
+      <button type="button" class="btn-submit modal-close" id="modal-close">Закрыть</button>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "СаратовТехСервис",
+    "description": "Качественный ремонт цифровой техники в Саратове: телефоны, ноутбуки, компьютеры, телевизоры, планшеты",
+    "telephone": "+7 (909) 334-95-11",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Саратов"
+    },
+    "openingHours": "Mo-Su 08:00-21:00",
+    "areaServed": ["Саратов", "Энгельс"],
+    "priceRange": "$$",
+    "url": "https://kadsnandjsaif.github.io/SarTehDigital"
+  }
+  </script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
